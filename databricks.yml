@@ -1,0 +1,10 @@
+bundle:
+  name: customer_data_pipeline
+
+workspace:
+  host: https://dbc-a6e73446-ca4c.cloud.databricks.com
+
+targets:
+  dev:
+    mode: development
+    default: true
