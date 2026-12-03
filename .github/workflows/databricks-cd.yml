@@ -15,8 +15,11 @@ jobs:
       - name: Install Databricks CLI
         uses: databricks/setup-cli@main
 
-      - name: Validate bundle
-        run: databricks bundle validate -t dev
+      - name: Validate all environments
+        run: |
+          databricks bundle validate -t dev
+          databricks bundle validate -t test
+          databricks bundle validate -t prod
         env:
           DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
           DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
