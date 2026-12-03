@@ -1,0 +1,10 @@
+bundle:
+  name: customer_data_pipeline
+
+workspace:
+  host: https://YOUR-DATABRICKS-WORKSPACE-URL
+
+targets:
+  dev:
+    mode: development
+    default: true
