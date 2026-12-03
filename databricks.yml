@@ -2,7 +2,7 @@ bundle:
   name: customer_data_pipeline
 
 workspace:
-  host: https://dbc-a6e73446-ca4c.cloud.databricks.com/browse/folders/4080035609925110?o=7474647594371559
+  host: https://dbc-a6e73446-ca4c.cloud.databricks.com
 
 targets:
   dev:
